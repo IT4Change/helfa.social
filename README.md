@@ -10,7 +10,7 @@ The forked original repository is [Ocelot-Social-Deploy-Rebranding](https://gith
 
 <!-- markdownlint-disable MD033 -->
 <p align="center">
-  <a href="https://ocelot.social" target="_blank"><img src="branding/static/img/custom/logo-squared.svg" alt="Ocelot-Social" width="40%" height="40%"></a>
+  <a href="https://ocelot.social" target="_blank"><img src="brandings/helfa/assets/logo-squared.svg" alt="Ocelot-Social" width="40%" height="40%"></a>
 </p>
 <!-- markdownlint-enable MD033 -->
 
@@ -47,7 +47,7 @@ Since all deployment methods described here depend on [Docker](https://docker.co
 
 The next step is:
 
-- [Configure And Branding](/branding/README.md)
+- [Configure And Branding](/brandings/helfa/README.md)
 
 ### Optional: Locally Testing Configuration And Branding
 
