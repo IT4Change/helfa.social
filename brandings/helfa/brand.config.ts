@@ -52,6 +52,11 @@ export default defineBranding({
   group: {
     descriptionMinLength: 10,
   },
+  theme: {
+    colorScheme: 'light dark',
+    // The e-mails stay light. Needs an Ocelot release with `theme.emailColorScheme`.
+    emailColorScheme: 'light',
+  },
   logos: {
     headerPath: 'assets/logo-horizontal.svg',
     headerMobilePath: 'assets/logo-horizontal.svg',
@@ -59,6 +64,16 @@ export default defineBranding({
     welcomePath: 'assets/logo-squared.svg',
     logoutPath: 'assets/logo-squared.svg',
     passwordResetPath: 'assets/logo-squared.svg',
+    // The dark theme: the lettering in the text colour of the dark theme, the brown of the tree a light tan, the green as it is.
+    light: {},
+    dark: {
+      headerPath: 'assets/logo-horizontal-dark.svg',
+      headerMobilePath: 'assets/logo-horizontal-dark.svg',
+      signupPath: 'assets/logo-squared-dark.svg',
+      welcomePath: 'assets/logo-squared-dark.svg',
+      logoutPath: 'assets/logo-squared-dark.svg',
+      passwordResetPath: 'assets/logo-squared-dark.svg',
+    },
   },
   headerMenu: {
     // Donation button; the icon used to be the framework-served /icon.png and is now a brand asset.
@@ -82,6 +97,8 @@ export default defineBranding({
     },
   },
   assets: {
+    // The tokens of the brand: none are set on purpose, the framework colours apply.
+    tokens: 'assets/css/tokens.css',
     css: [],
     html,
     favicon: 'assets/favicon.ico',
