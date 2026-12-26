@@ -78,7 +78,10 @@ export default defineBranding({
   headerMenu: {
     // Donation button; the icon used to be the framework-served /icon.png and is now a brand asset.
     customButton: {
-      iconPath: 'assets/icon.png',
+      // The tree of the logo, without lettering, for each theme. The app icon (icon.png) has its own ground.
+      iconPath: 'assets/donate-icon.svg',
+      light: { iconPath: 'assets/donate-icon.svg' },
+      dark: { iconPath: 'assets/donate-icon-dark.svg' },
       iconWidth: '28px',
       iconAltText: 'Donate',
       toolTipIdent: 'rebranding.header.donate.tooltip',
